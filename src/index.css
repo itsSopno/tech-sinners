@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+    background-color: #f4f4e8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+    font-family: "DirtyLine";
+    src: url("../src/FONT/Dirtyline\ 36daysoftype\ 2022.woff") format("opentype"),
+         url("../src//FONT/Dirtyline\ 36daysoftype\ 2022.woff2") format("truetype");
+ font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+}
+.font-dirty{
+    font-family: "Dirtyline", sans-serif ;
+}

@@ -1,0 +1,131 @@
+/* Gap remove korar jonno */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nav-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: transparent;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  letter-spacing: 2px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: black;
+  padding: 8px 16px;
+  letter-spacing: 1px;
+}
+
+/* Fullscreen Overlay */
+.fullscreen-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f4f4e8;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-content {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  width: 80%;
+  max-width: 1400px;
+}
+
+.section-one {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav-image img {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.one-text h3 {
+  font-size: 20px;
+  padding: 5px 0;
+}
+
+.one-text p {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.nav-links {
+  list-style: none;
+}
+
+.link {
+  margin: 20px 0;
+}
+
+.anchor {
+  text-decoration: none;
+  color: black;
+  font-size: 60px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.anchor:hover {
+  color: #666;
+}
+
+/* Responsive: Mobile-e image niche chole jabe */
+@media (max-width: 768px) {
+  .overlay-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .nav-image img {
+    width: 250px;
+    height: 300px;
+  }
+  
+  .one-text p {
+    font-size: 20px;
+  }
+  
+  .anchor {
+    font-size: 30px;
+  }
+  
+  .top-bar {
+    padding: 20px 30px;
+  }
+}
